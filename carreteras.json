@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "carretera": "A-2",
+        "tipo_incidente": "obras",
+        "severidad": "media",
+        "descripcion": "Obras de mantenimiento km 45",
+        "fecha": "2024-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "carretera": "M-30",
+        "tipo_incidente": "trafico_denso",
+        "severidad": "alta",
+        "descripcion": "Retenciones importantes por hora punta",
+        "fecha": "2024-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6822,
+          40.4378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "carretera": "A-1",
+        "tipo_incidente": "accidente",
+        "severidad": "baja",
+        "descripcion": "Accidente sin heridos, carril derecho afectado",
+        "fecha": "2024-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6892,
+          40.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "carretera": "A-2",
+        "tipo_incidente": "obras",
+        "severidad": "media",
+        "descripcion": "Obras de mantenimiento km 48",
+        "fecha": "2025-12-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7038,
+          43.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "carretera": "A-90",
+        "tipo_incidente": "accidente",
+        "severidad": "media",
+        "descripcion": "Accidente colateral camión",
+        "fecha": "2025-12-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.7038,
+          3.4168
+        ]
+      }
+    }
+  ]
+}
