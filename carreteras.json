@@ -72,24 +72,6 @@
           43.4168
         ]
       }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": 5,
-        "carretera": "A-90",
-        "tipo_incidente": "accidente",
-        "severidad": "media",
-        "descripcion": "Accidente colateral camión",
-        "fecha": "2025-12-02"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -12.7038,
-          3.4168
-        ]
-      }
     }
   ]
 }
